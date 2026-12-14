@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Semantic Table Elements Practice</title>
+</head>
+<body style="font-family: Arial, sans-serif; padding: 20px;">
+
+    <h1>Advanced Semantic Table Structure</h1>
+    <p>This table showcases how to organize data cleanly using standard structural blocks:</p>
+
+    <!-- The complete table container -->
+    <table width="100%" border="2" cellpadding="12" cellspacing="0" style="border-collapse: collapse;">
+        
+        <!-- 1. CAPTION: The overarching title/heading of the table. 
+             It always appears centered at the very top of the table naturally. -->
+        <caption><strong>Chitkara University Academic Fee Breakdown</strong></caption>
+
+        <!-- 2. THEAD (Table Head): Groups the header rows. 
+             If a table spans across multiple printed pages, the browser will repeat this head bar at the top of each page automatically! -->
+        <thead bgcolor="#2c3e50" style="color: white;">
+            <tr>
+                <!-- 3. TH (Table Header Cell): Used instead of <td> for header titles. 
+                     The browser automatically makes <th> text bold and centers it. -->
+                <th>Academic Year</th>
+                <th>Course Module</th>
+                <th>Tuition Fee (₹)</th>
+            </tr>
+        </thead>
+
+        <!-- 4. TBODY (Table Body): Houses the core data rows of the table. -->
+        <tbody bgcolor="#f9f9f9">
+            <tr>
+                <td>Semester 1</td>
+                <td>Computer Science & Engineering Basics</td>
+                <td>1,20,000</td>
+            </tr>
+            <tr>
+                <td>Semester 2</td>
+                <td>Data Structures & AI Foundations</td>
+                <td>1,20,000</td>
+            </tr>
+            <tr>
+                <td>Semester 3</td>
+                <td>Advanced Full Stack Development</td>
+                <td>1,25,000</td>
+            </tr>
+        </tbody>
+
+        <!-- 5. TFOOT (Table Foot): Groups the summary or calculation rows at the very bottom. -->
+        <tfoot bgcolor="#ecf0f1" style="font-weight: bold;">
+            <tr>
+                <td>Total Summary</td>
+                <td>Full Year 2026 Academic Cycle</td>
+                <td>3,65,000</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+</body>
+</html>
